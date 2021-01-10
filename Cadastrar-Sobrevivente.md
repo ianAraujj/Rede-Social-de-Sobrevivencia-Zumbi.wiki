@@ -4,7 +4,7 @@
 
 Rota para cadastrar um novo Sobrevivente.
 
-### Paramêtros:
+### Parâmetros:
 
 #### BODY:
 

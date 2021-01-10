@@ -2,7 +2,9 @@
 
 ### Descrição
 
-Rota para realizar o LOGIN na aplicação. Lembrando que esta aplicação utiliza uma Autenticação JWT (Json Web Token).
+Rota para realizar o LOGIN na aplicação. Lembrando que esta aplicação utiliza uma Autenticação JWT (Json Web Token). Abaixo, é mostrado aonde é inserido o TOKEN de Autenticação no **POSTMAN**
+
+![image](https://user-images.githubusercontent.com/53804505/104120361-ff250680-5314-11eb-8a06-c44d425b2336.png)
 
 ### Parâmetros:
 

@@ -4,7 +4,7 @@
 
 Rota para realizar o LOGIN na aplicação. Lembrando que esta aplicação utiliza uma Autenticação JWT (Json Web Token).
 
-### Paramêtros:
+### Parâmetros:
 
 #### BODY:
 

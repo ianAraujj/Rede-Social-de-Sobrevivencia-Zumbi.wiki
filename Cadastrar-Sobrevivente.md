@@ -20,11 +20,11 @@ Rota para cadastrar um novo Sobrevivente.
 
 * **"ultimo_local"**: contém a latitude e a longitude atual do Sobrevivente.
 
-* **"latitude"**
+* **"latitude"**: É uma STRING
 
-* **"longitude"**
+* **"longitude"**: É uma STRING
 
-* **"recursos"**: Este campo é um ARRAY de elementos. Cada elemento dentro de **recursos** deve contem os campos "item" e "quantidade". Mais detalhes no exemplo abaixo.
+* **"recursos"**: Este campo é um ARRAY de elementos. Cada elemento dentro de **recursos** deve conter os campos "item" e "quantidade". Mais detalhes no exemplo abaixo.
 
 * **"item"**: É o nome do Item. Lembrando que os Itens devem ser cadastrados antes do cadastro de Sobreviventes
 
